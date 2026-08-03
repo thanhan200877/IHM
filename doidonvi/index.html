@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IHM (Integrated Highschool Mathematics) - Tổng hợp công thức toán học THPT</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">
+            <div class="logo-symbol">∑</div>
+            <div>
+                <h2>IHM</h2>
+                <p>Tổng hợp công thức toán học THPT</p>
+            </div>
+        </div>
+    </header>
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="home-btn">
+                <a href="" class="side-link"> ⌂
+                    <span>Trang chủ</span></a>
+            </div>
+            <div class="section-title">
+                DANH MỤC
+            </div>
+            <nav>
+                <div class="nav-item">
+                    <a href="/daiso/index.html" class="side-link"> <span>x²</span> Đại số</a>
+
+                </div>
+                <div class="nav-item"><a href="/hinhhoc/index.html" class="side-link"> <span>△</span>
+                        Hình học</a>
+
+                </div>
+                <div class="nav-item"> <a href="/luonggiac/" class="side-link"> <span>∿</span>
+                        Lượng giác</a>
+
+                </div>
+            </nav>
+            <div class="section-title">
+                CÔNG CỤ
+            </div>
+            <nav>
+                <div class="nav-item"><a href="/congcutinhnhanh/index.html" class="side-link"> <span>▣</span>
+                        Công cụ tính nhanh</a>
+                </div>
+                <div class="nav-item"><a href="/doidonvi/index.html" class="side-link"> <span>⇄</span>
+                        Chuyển đổi đơn vị</a>
+                </div>
+            </nav>
+        </aside>
+        <main class="main">
+            <section class="page-intro">
+                <div class="breadcrumb">
+                    Trang chủ
+                    <span>/</span>
+                    Công cụ tính nhanh
+                </div>
+                <div class="intro-content">
+                    <div>
+                        <h1>
+                            Công cụ tính nhanh
+                        </h1>
+                        <p>
+                            Nhập bài toán, chọn dạng bài và
+                            sử dụng công cụ để kiểm tra đáp án
+                            nhanh chóng.
+                        </p>
+                    </div>
+                    <div class="intro-symbol">
+                        √x
+                    </div>
+                </div>
+            </section>
+            <section class="calculator-area">
+                <div class="calculator-card">
+                    <div class="card-header">
+                        <div>
+                            <h2>
+                                Giải bài toán
+                            </h2>
+                            <p>
+                                Nhập dữ liệu để bắt đầu
+                            </p>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            Chọn dạng bài
+                        </label>
+                        <select id="problemType">
+                            <option value="linear">
+                                Phương trình bậc nhất
+                            </option>
+                            <option value="quadratic">
+                                Phương trình bậc hai
+                            </option>
+                            <option value="fraction">
+                                Phép tính phân số
+                            </option>
+                            <option value="percentage">
+                                Tính phần trăm
+                            </option>
+                        </select>
+                    </div>
+                    <div id="inputArea" class="input-area">
+                    </div>
+                    <div class="button-group">
+                        <button id="solveBtn" class="solve-btn">
+                            Giải bài
+                        </button>
+                        <button id="clearBtn" class="clear-btn">
+                            Xóa
+                        </button>
+                    </div>
+                </div>
+                <div id="resultCard" class="result-card">
+                    <div class="result-header">
+                        <span class="result-icon">
+                            ✓
+                        </span>
+                        <div>
+                            <h2>
+                                Kết quả
+                            </h2>
+                            <p>
+                                Đáp án sẽ hiển thị ở đây
+                            </p>
+                        </div>
+                    </div>
+                    <div id="resultContent" class="result-content">
+                        <div class="empty-result">
+                            <span>
+                                ∑
+                            </span>
+                            <p>
+                                Nhập bài toán và nhấn
+                                "Giải bài"
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="quick-section">
+                <div class="section-heading">
+                    <h2>
+                        Công cụ phổ biến
+                    </h2>
+                    <p>
+                        Truy cập nhanh các công cụ thường dùng
+                    </p>
+                </div>
+                <div class="quick-grid">
+                    <button class="quick-card" data-type="linear">
+                        <span class="quick-icon">
+                            x
+                        </span>
+                        <h3>
+                            Phương trình bậc nhất
+                        </h3>
+                        <p>
+                            ax + b = 0
+                        </p>
+                    </button>
+                    <button class="quick-card" data-type="quadratic">
+                        <span class="quick-icon">
+                            x²
+                        </span>
+                        <h3>
+                            Phương trình bậc hai
+                        </h3>
+                        <p>
+                            ax² + bx + c = 0
+                        </p>
+                    </button>
+                    <button class="quick-card" data-type="fraction">
+                        <span class="quick-icon">
+                            ½
+                        </span>
+                        <h3>
+                            Phân số
+                        </h3>
+                        <p>
+                            Cộng, trừ, nhân, chia
+                        </p>
+                    </button>
+                    <button class="quick-card" data-type="percentage">
+                        <span class="quick-icon">
+                            %
+                        </span>
+                        <h3>
+                            Phần trăm
+                        </h3>
+                        <p>
+                            Tính nhanh phần trăm
+                        </p>
+                    </button>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
